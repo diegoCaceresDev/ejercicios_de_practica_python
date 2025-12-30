@@ -1,0 +1,26 @@
+# --- EJERCICIO DE REPASO: Eficiencia de Planta de Tratamiento ---
+
+# 1. Datos de entrada (Concentración de DBO - Demanda Biológica de Oxígeno)
+# DBO en mg/L
+dbo_entrada = 250.0  
+dbo_salida = 25.0    
+
+# 2. CÁLCULO MATEMÁTICO
+# Tarea: Calcula la eficiencia de remoción en porcentaje.
+# Fórmula: Eficiencia = ((Entrada - Salida) / Entrada) * 100
+eficiencia = ((dbo_entrada - dbo_salida) / dbo_entrada) * 100
+
+print(f"--- Reporte de Eficiencia PTAR ---")
+print(f"DBO Entrada: {dbo_entrada} mg/L")
+print(f"DBO Salida: {dbo_salida} mg/L")
+print(f"Eficiencia calculada: {eficiencia}%")
+
+# 3. LÓGICA DE DECISIÓN (CONDICIONALES)
+# La norma exige una eficiencia mínima del 90%
+norma_minima = 90.0
+
+if eficiencia >= norma_minima:
+    print("✅ RESULTADO: La planta opera correctamente y CUMPLE la norma.")
+else:
+    print("⚠️ RESULTADO: Eficiencia baja. NO CUMPLE la norma.")
+    print("Acción: Revisar sistema de aeración y lodos.")
